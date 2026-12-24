@@ -2,7 +2,7 @@
 
 Portfólio pessoal de Luiz Gustavo Garcia da Silva, desenvolvedor full-stack de Governador Valadares (MG), com projetos e commits públicos buscados ao vivo da API do GitHub (@Fafa-dev18) e retrato de reserva datado quando a API não responde.
 
-Página publicada: https://portfolio-luiz-gustavo-seven.vercel.app/
+**[Portfólio](https://luizgustavo-dev.vercel.app/)**
 
 ## Como funciona
 
